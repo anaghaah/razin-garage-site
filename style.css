@@ -1,0 +1,534 @@
+/* Minimalist & Realistic Style Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #fafafa;
+    color: #222222;
+    line-height: 1.6;
+}
+/* ==========================================================================
+   New White Sticky Navbar Structure 
+   ========================================================================== */
+.main-navbar {
+    position: sticky;
+    top: 0;
+    background-color: #ffffff !important;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    z-index: 10000;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Left Brand Settings */
+.nav-branding {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-logo-img {
+    height: 42px !important;
+    width: auto !important;
+    object-fit: contain;
+    display: block;
+}
+
+.company-title {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #111111;
+    letter-spacing: 0.5px;
+}
+
+/* Right Side Configuration */
+.nav-menu-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #333333;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding-bottom: 6px;
+    transition: color 0.2s ease;
+}
+
+.nav-item:hover {
+    color: #000000;
+}
+
+/* The dark red underline indicator for the active page item (Home) */
+.active-link {
+    border-bottom: 2px solid #b31919;
+    color: #000000;
+}
+
+/* Search Icon Layout */
+.header-search-icon {
+    color: #444444;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+/* ==========================================================================
+   Centered About Us Section Styling
+   ========================================================================== */
+.about-section {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+    text-align: center; /* Centers all primary headers globally */
+}
+
+/* Centralized content block restriction */
+.about-center-wrapper {
+    max-width: 850px; /* Restricts layout width slightly so lines of text are highly readable */
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-content {
+    text-align: center; /* Forces the internal paragraph details to center alignment */
+    width: 100%;
+}
+
+.about-content h3 {
+    font-size: 1.6rem;
+    color: #111111;
+    margin-bottom: 15px;
+}
+
+.about-lead {
+    color: #555555;
+    font-size: 1.05rem;
+    margin-bottom: 40px;
+    line-height: 1.7;
+}
+
+/* Centered Features List layout */
+.about-features {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.feature-item {
+    text-align: center; /* Center aligns every feature point text */
+}
+
+.feature-item strong {
+    display: block;
+    font-size: 1.15rem;
+    color: #111111; /* Accent red headline color */
+    margin-bottom: 6px;
+}
+
+.feature-item p {
+    color: #666666;
+    font-size: 0.95rem;
+    max-width: 650px;
+    margin: 0 auto; /* Keeps paragraph blocks centered perfectly */
+}
+
+/* Horizontal Stats placed underneath your descriptions */
+.about-stats-row {
+    display: flex;
+    flex-direction: row; /* Forces the two cards onto a single side-by-side row */
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+}
+
+.stat-card {
+    background-color: #fafafa;
+    border: 1px solid #e5e5e5;
+    padding: 25px 40px;
+    border-radius: 8px;
+    min-width: 240px; /* Gives each card uniform width */
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+.stat-number {
+    display: block;
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #ffcc00; /* Matching custom yellow tone */
+    line-height: 1;
+    margin-bottom: 5px;
+}
+
+.stat-label {
+    font-size: 0.95rem;
+    color: #222222;
+    font-weight: 600;
+}
+
+/* Mobile responsive collapsing for narrow mobile phone dimensions */
+@media (max-width: 600px) {
+    .about-stats-row {
+        flex-direction: column; /* Automatically stacks stats vertically on mobile phones */
+        gap: 15px;
+        align-items: center;
+    }
+    
+    .stat-card {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+/* ==========================================================================
+   Header Layout Alignment Fix (Keeps your banner safely below navbar)
+   ========================================================================== */
+header {
+    background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.8)), 
+                url('images/bg.jpg') no-repeat center center/cover;
+    padding: 120px 0 !important; /* Adjusted padding to safely space out content */
+    text-align: center;
+    border-bottom: 2px solid #333333;
+}
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 0;
+}
+/* Responsive adjustments for phones */
+@media (max-width: 768px) {
+    header {
+        padding: 80px 0;
+    }
+    
+    header h1 {
+        font-size: 2.2rem; /* Shrinks the title slightly so it fits on phone screens */
+    }
+
+    .tagline {
+        font-size: 1.1rem;
+        padding: 0 10px;
+    }
+
+    /* Forces the cards to stack on top of each other and take up full width */
+    .services-grid {
+        grid-template-columns: 1fr !important; 
+        gap: 20px;
+        padding: 0 10px;
+    }
+
+    /* Makes the images taller and clearer on mobile */
+    .card-icon {
+        height: 220px; 
+    }
+    
+    .cta-btn {
+        width: 100%;
+        display: block;
+        text-align: center;
+    }
+}
+/* Bright, Realistic Header Banner */
+/* Industrial Mechanical Background Header */
+header {
+    background: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.8)), 
+                url('images/bg.jpg') no-repeat center center/cover;
+    padding: 140px 0;
+    text-align: center;
+    border-bottom: 2px solid #333333;
+}
+
+/* Make header text white so it stands out over the gears */
+header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #ffcc00; /* This changes the text to a sharp, bright automotive yellow */
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+/* Adjust your tagline typography */
+.tagline {
+    font-size: 1.25rem;
+    color: #ffcc00;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+    font-weight: 400;
+}
+
+.rating {
+    display: inline-block;
+    padding: 6px 16px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #444444;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.cta-btn {
+    display: inline-block;
+    background-color: #b31919; /* Deep automotive red */
+    color: #ffffff;
+    padding: 16px 36px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 15px rgba(179, 25, 25, 0.3);
+}
+
+.cta-btn:hover {
+    background-color: #941313;
+    transform: translateY(-2px);
+}
+
+.cta-btn:hover {
+    background-color: #333333;
+}
+
+/* Minimalist Services Section */
+.services {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+    text-align: center;
+}
+
+.services h2, .contact h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #111111;
+    margin-bottom: 15px;
+}
+
+.section-intro {
+    color: #666666;
+    margin-bottom: 50px;
+    font-size: 1.05rem;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* Clean Photo/Text Cards */
+.card {
+    background-color: #ffffff;
+    padding: 0 0 25px 0; /* Removes top/side padding so the image fits perfectly */
+    border-radius: 8px;
+    border: 1px solid #e5e5e5;
+    text-align: left;
+    overflow: hidden; /* This keeps the image corners rounded along with the card */
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    border-color: #111111;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+/* Styling for the small icons inside the cards */
+.card-icon {
+    display: block;
+    width: 100%; /* Spans 100% of the card width */
+    height: 180px; /* Gives it a nice, readable height */
+    margin: 0 0 20px 0; /* Clears out the centering margins, adds space below */
+    padding: 0; /* Removes the inner spacing */
+    border: none; /* Removes the old circle border */
+    border-radius: 0; /* Resets the round shape to a rectangle */
+    object-fit: cover; /* Crucial: crops and fills the space beautifully without stretching your cars */
+}
+
+/* Optional: Slight hover effect on the icon itself */
+.card:hover .card-icon {
+    border-color: #ffffff; /* Turns white on hover */
+    background-color: #333333;
+}
+
+.card h3, .card p {
+    padding: 0 20px;
+}
+
+.card h3 {
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+    color: #111111;
+}
+
+.card p {
+    color: #666666;
+    font-size: 0.95rem;
+}
+
+/* Contact & Interactive Map Section */
+.contact {
+    background-color: #fafafa;
+    text-align: center;
+}
+
+.contact-info {
+    margin-bottom: 40px;
+}
+
+.contact p {
+    font-size: 1.05rem;
+    margin-bottom: 12px;
+    color: #444444;
+}
+
+.map-container {
+    max-width: 900px;
+    margin: 0 auto;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+/* Footer styling */
+footer {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 30px 0;
+    color: #888888;
+    font-size: 0.85rem;
+    border-top: 1px solid #e5e5e5;
+}
+
+/* Mobile Responsiveness */
+/* ==========================================================================
+   Complete Mobile Viewport Spacing Fix
+   ========================================================================== */
+@media (max-width: 768px) {
+    /* 1. Prevent global horizontal scrolling overflows */
+    html, body {
+        overflow-x: hidden;
+        width: 100%;
+    }
+
+    /* 2. Scale down the navbar components so they don't break lines */
+    .main-navbar {
+        padding: 10px 15px !important;
+        flex-wrap: wrap; /* Allows items to shift gracefully if needed */
+    }
+
+    .company-title {
+        font-size: 0.95rem !important; /* Makes the branding small enough to fit */
+    }
+
+    .header-logo-img {
+        height: 32px !important; /* Scales down logo badge */
+    }
+
+    /* 3. Drop horizontal text links into a clean, wraps-under format */
+    .nav-links {
+        gap: 12px !important;
+    }
+
+    .nav-item {
+        font-size: 0.8rem !important;
+        padding-bottom: 2px;
+    }
+
+    /* 4. Fix the compressed giant yellow hero text view */
+    header {
+        padding: 100px 0 60px 0 !important;
+    }
+
+    header h1 {
+        font-size: 1.8rem !important; /* Drastically shrinks font to stop text stacking */
+        letter-spacing: 1px !important;
+        line-height: 1.2 !important;
+        margin-bottom: 10px !important;
+    }
+
+    .tagline {
+        font-size: 1rem !important;
+        line-height: 1.4 !important;
+        padding: 0 15px !important;
+        margin-bottom: 20px !important;
+    }
+
+    .rating {
+        margin-bottom: 20px !important;
+        font-size: 0.8rem !important;
+    }
+
+    .cta-btn {
+        width: 85%;
+        display: inline-block;
+        font-size: 0.9rem !important;
+        padding: 12px 20px !important;
+    }
+}
+
+/* Floating WhatsApp Button Frame */
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366; /* Official WhatsApp Green */
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    z-index: 9999; /* Keeps it on top of everything else */
+    transition: all 0.3s ease;
+}
+
+/* Size of the WhatsApp Logo Graphic */
+.whatsapp-icon {
+    width: 24px;
+    height: 24px;
+}
+
+/* Hover effect to make it feel interactive */
+.whatsapp-float:hover {
+    background-color: #128c7e; /* Slightly darker teal-green */
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+}
+
+/* Clean adjustments for small mobile screens */
+@media (max-width: 480px) {
+    .whatsapp-float {
+        bottom: 20px;
+        right: 20px;
+        padding: 10px 16px;
+    }
+    .whatsapp-float span {
+        display: none; /* Hides the text on small phones to leave just a clean circular icon */
+    }
+}
